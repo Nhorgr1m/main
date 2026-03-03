@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Слогораздел</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+
+
+</head>
+<body>
+
+
+<div class="container">
+
+  <div class="input-area">
+    <div class="input-toolbar">
+      <span class="toolbar-label">Текст</span>
+      <div class="toolbar-actions">
+        <button class="btn-small" onclick="clearAll()">Очистить</button>
+      </div>
+    </div>
+    <textarea id="input" placeholder="Введите слова или текст..."></textarea>
+  </div>
+
+  <div class="options-row">
+    <div class="lang-toggle">
+      <button class="lang-btn active" id="lang-ru" onclick="setLang('ru')">РУС</button>
+      <button class="lang-btn" id="lang-be" onclick="setLang('be')">БЕЛ</button>
+    </div>
+    <button class="btn-main" onclick="process()">Разделить</button>
+  </div>
+
+  <div class="result-area" id="result-area" style="display:none">
+    <div class="result-toolbar">
+      <span class="toolbar-label">Результат</span>
+      <div class="result-stats" id="stats"></div>
+    </div>
+    <div class="result-content" id="result-content"></div>
+    <div class="vowels-hint" id="vowels-hint"></div>
+    <div class="copy-btn-row">
+      <button class="btn-small" onclick="copyText()">Копировать</button>
+    </div>
+  </div>
+
+</div>
+
+<div class="notification" id="notif"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
